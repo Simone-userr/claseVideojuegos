@@ -46,5 +46,9 @@ public class VideojuegoController {
         service.modificar(antiguo, nuevo);
         return "juego modificado";
     }
+    @GetMapping("/buscar/{nombre}")
+    public String buscar(@PathVariable String nombre){
+        return service.buscar(nombre);
+    }
 }
 

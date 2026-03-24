@@ -26,4 +26,7 @@ public class videojuegoService {
     public void modificar (String antiguo, String nuevo){
         repository.modificarJuego(antiguo, antiguo);
     }
+    public String buscar(String nombre){
+        return repository.BuscarJuego(nombre);
+    }
 }
